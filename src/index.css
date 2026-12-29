@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-marca: #0b3d91;
+  --color-acento: #ffd23f;
+  --color-fondo: #f3f6fb;
+  --color-texto: #14213d;
+  --font-sans: 'Barlow', sans-serif;
+  --font-titulo: 'Barlow Condensed', sans-serif;
+}
+
+body {
+  background: var(--color-fondo);
+  color: var(--color-texto);
+}
